@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 840" fill="none" stroke="#92af96" stroke-width="1">
+ <defs>
+   <path id="line" d="M-180 620C-51 687 201 570 262 469S250 197 438 146 688 200 736 7 926 5 1020 61" />
+   <g id="range">
+     <use href="#line" />
+     <use href="#line" x="9" y="12"/>
+     <use href="#line" x="16" y="25"/>
+     <use href="#line" x="24" y="37"/>
+     <use href="#line" x="30" y="50"/>
+   </g>
+ </defs>
+ <use href="#range" x="-110" y="-211"/><use href="#range" x="-77" y="-147"/>
+ <use href="#range" x="-45" y="-83"/><use href="#range" x="-10" y="-19"/>
+ <use href="#range" x="25" y="45"/><use href="#range" x="58" y="109"/>
+ <use href="#range" x="98" y="174"/><use href="#range" x="140" y="238"/>
+ <use href="#range" x="186" y="302"/><use href="#range" x="235" y="366"/>
+ <use href="#range" x="286" y="430"/><use href="#range" x="342" y="495"/>
+</svg>

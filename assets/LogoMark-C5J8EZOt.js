@@ -1,0 +1,1 @@
+import{n as e}from"./globals-B7koV8QH.js";var t=e();function n({className:e=``}){return(0,t.jsxs)(`span`,{className:`gs-leaf-mark ${e}`.trim(),"aria-hidden":`true`,children:[(0,t.jsx)(`span`,{className:`gs-leaf-mark__leaf`}),(0,t.jsx)(`span`,{className:`gs-leaf-mark__letters`,children:`GS`})]})}export{n as t};
