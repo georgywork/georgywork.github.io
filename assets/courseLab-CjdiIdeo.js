@@ -1,0 +1,1 @@
+import{n as e,s as t}from"./globals-B7koV8QH.js";import{t as n}from"./Course-BHKeXlbj.js";var r=t(),i=e(),a=document.getElementById(`root`);a.hasChildNodes()?(0,r.hydrateRoot)(a,(0,i.jsx)(n,{})):(0,r.createRoot)(a).render((0,i.jsx)(n,{}));
