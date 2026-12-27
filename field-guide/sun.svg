@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#264e40" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M32.1 3v5.3M17.3 7l2.8 4.9M6.6 18l4.8 2.8M46.9 7l-2.7 4.8m13.3 6.1-4.9 3" stroke="#dc8821" stroke-width="2.8"/>
+  <path d="M13.7 35.4a18.6 18.6 0 1 1 36.6-1.6Z" fill="#ffc545" stroke="#e99626" stroke-width="1.4"/>
+  <path d="M20 22.8a14.8 14.8 0 0 1 14.4-7.3" stroke="#fff1a7" stroke-width="2.4"/>
+  <path d="M14.4 30.2q19.5-8.6 35.8-3.1l.5 8.6H14Z" fill="#f3a12b" stroke="none"/>
+  <path d="M2.1 30.8C19.2 24.7 32 28 56.9 45.4Q30.3 64.7 2.1 30.8Z" fill="#b9d354" stroke="#2b663f"/>
+  <path d="M4.6 31.7q18.8 1.8 34.8 13.9" stroke="#f8ee88" stroke-width="2.7"/>
+  <path d="M8.8 40.1C23.9 31.8 42.6 24.5 62 29.5 50.3 53.1 28.5 59.4 8.8 40.1Z" fill="#70ac47" stroke="#20583f"/>
+  <path d="M12.1 40.1q27.2-10.2 44.1-9.4-22.9 2.8-39 13Z" fill="#d2df64" stroke="none"/>
+  <path d="M22.8 48.6q13.5-9.7 34.5-14.4Q42.4 51.9 22.8 48.6Z" stroke="none" fill="#398550"/>
+  <path d="M31.8 59.6q-1.9-10.5 5.2-16.5m-5.3 11.6q-3.1-6.1-10.2-7.1" stroke="#fff9eb" stroke-width="6.8"/>
+  <path d="M31.8 59.6q-1.9-10.5 5.2-16.5m-5.3 11.6q-3.1-6.1-10.2-7.1" stroke="#124934" stroke-width="3.1"/>
+  <path d="M32 50.8Q32.5 38 49.3 37.2 46.7 50 32 50.8Zm-1.8 1.8Q18 53.9 13.4 43.1q13.4-.7 16.8 9.5Z" fill="#154b36" stroke="#fff9eb" stroke-width="2.1"/>
+  <path d="M31.9 53.6Q31.8 47.8 38 45m-6.7 8.5q-2.2-3-7.6-5" stroke="#154b36" stroke-width="2.9"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#264e40" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 57.4q25-4.3 56 0-19.8 5-56 0Z" fill="#dfce99" stroke="none"/>
+  <path d="M11 20h42v27H11Z" fill="#8d6949"/>
+  <path d="M15 22h34v19H15Z" fill="#efe9c1"/>
+  <path d="M16 24h32v3l-32 6Z" fill="#be9668" stroke="none"/>
+  <path d="M14 7.5Q31.3 5.3 50 7l9.4 13.6Q31.6 24 4.5 21Z" fill="#fff5d5" stroke="#694531"/>
+  <path d="m14.4 8.4 6.3-.6-6.3 13-8.5-.6Zm14.1-1 7 .1 1.8 14.4h-11ZM43.3 7.6l6.3.2 8.3 12.5-8.4.6Z" fill="#e96b30" stroke="none"/>
+  <path d="M15.5 9.3q16.1-1.6 33-.8" stroke="#fff7c0" stroke-width="1.1"/>
+  <path d="M4.5 20.7q25.5 2.3 54.9-.2l-.2 4.2q-5 7-10.7.8-5.2 7-11 0-5.3 6.8-11 0-5.5 6.9-11 0-5 6.5-11-.1Z" fill="#fff0bf" stroke="#70452b"/>
+  <path d="m4.5 20.7 10.1.8.9 4q-5 6.5-11-.1Zm22 1.1h11v3.7q-5.3 6.8-11 0Zm22.4-.6 10.5-.7-.2 4.2q-5 7-10.7.8Z" fill="#cd4f27" stroke="#753f2b" stroke-width="1.2"/>
+  <path d="M10 44v12l44 1V44Z" fill="#ae6840" stroke="#6b4c36"/>
+  <path d="M13 46v8m8-8v9m18-9v9m12-8v8" stroke="#f9b561" stroke-width="2.5"/>
+  <path d="M6.1 42.8Q30 44 58.2 42v4Q27 48 6 46Z" fill="#f5c27b" stroke="#6e4a35"/>
+  <path d="M11.5 36.2q-8-4.8 1-5.4 3.2-5.6 6.4 0 6.9-5 7 2.7l-1.8 4.3M39 37q-4.8-8.7 4.9-6 4.6-6.5 7 1.1Q59.8 29 54 37Z" fill="#92bb42" stroke="#397047"/>
+  <g stroke="#99452e" stroke-width="1.1" fill="#f36438">
+    <circle cx="17.5" cy="34.4" r="3.3"/><circle cx="23.6" cy="34.8" r="3.1"/><circle cx="41" cy="34" r="3.3"/><circle cx="47" cy="33.4" r="3.7"/><circle cx="52.9" cy="35.6" r="3"/>
+  </g>
+  <path d="M8.1 35.8 28 37l-1.6 6-16.4-.6Zm27.7 1.1 20-1.1-1.2 6.3-17.8.6Z" fill="#e59c4c" stroke="#794b2c"/>
+  <path d="m13 38 11 .8m16 0 12-.6" stroke="#ffe8a0"/>
+  <path d="M25 51q-4-7 1.3-6.5 4-6.2 7.2.3Q41 43 39 51Z" fill="#629849"/>
+  <circle cx="29" cy="48.2" r="3.2" fill="#ed6332" stroke="#8d4127"/>
+  <path d="m23 49.7 16-.5-2 9H24Z" fill="#f3b360" stroke="#825634"/>
+  <path d="m26 52.3 10-.4" stroke="#fff0a7"/>
+</svg>
